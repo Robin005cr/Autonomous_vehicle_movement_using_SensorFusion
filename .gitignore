@@ -1,6 +1,8 @@
 # Visual Studio and VS Code settings
 .vs/
 .vscode/
+.venv/
+projectenv/
 
 # Build or output folder
 out/
