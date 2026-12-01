@@ -14,5 +14,6 @@
 #include <iostream>
 class KalmanFilter
 {
-
+    void predict(const Eigen::VectorXd& u, double dt);
+    void correct(const Eigen::VectorXd& z,double dt);
 };
